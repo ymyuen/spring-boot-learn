@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Thymeleaf Demo</title>
+</head>
+<body>
+Hello World of Spring !
+
+<br><br>
+
+Student name: <span th:text="${param.studentName}"/>
+<!-- http://localhost:8080/processForm?studentName=123123 <- request URL -->
+<!-- we can access the URL param by the default value "param"-->
+
+<br><br>
+
+The message: <span th:text="${message}"/>
+
+</body>
+</html>
